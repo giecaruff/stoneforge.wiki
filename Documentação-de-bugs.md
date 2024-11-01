@@ -1,7 +1,8 @@
 # Bugs
 Página dedicada a documentação de bugs conhecidos.
 ___
-## Problems when installing version from PyPi by @albano-a
+## v0.1.4
+### Problems when installing version from PyPi by @albano-a
 Original post on issue [Issue #80](https://github.com/giecaruff/stoneforge/issues/80)
 
 (This issue serves just as an organization issue, the problem was already solved in the most recent branch, just not merged yet)
